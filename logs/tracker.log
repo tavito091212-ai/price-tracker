@@ -37846,3 +37846,33 @@
 2026-11-29 19:18:02,040  INFO  Mensaje enviado a ntfy
 2026-11-29 19:18:02,173  ERROR  Error enviando Discord: HTTP 404 {"message": "Unknown Webhook", "code": 10015}
 2026-11-29 19:18:02,432  INFO  Mensaje enviado a ntfy
+2026-11-30 01:56:20,434  INFO  
+──────────────────────────────────────────────────
+2026-11-30 01:56:20,434  INFO  ▶ Revisando 3 producto(s) — 2026-11-30 01:56
+2026-11-30 01:56:20,434  INFO  ──────────────────────────────────────────────────
+2026-11-30 01:56:20,587  INFO  
+🔍 ✈️ Vuelo Bogotá → Miami
+2026-11-30 01:56:20,587  INFO    APIs de vuelo no disponibles; usando Skyscanner como respaldo
+2026-11-30 01:56:21,421  INFO    Abriendo: https://www.google.com/flights?hl=es#search;f=BOG;t=MIA;d=20...
+2026-11-30 01:56:25,658  WARNING    ❌ No se pudo extraer el precio
+2026-11-30 01:56:25,677  WARNING    Saltando — no se obtuvo precio
+2026-11-30 01:56:25,678  INFO  
+🔍 ✈️ Vuelo Bucaramanga → Miami
+2026-11-30 01:56:25,678  INFO    APIs de vuelo no disponibles; usando Skyscanner como respaldo
+2026-11-30 01:56:25,794  INFO    Abriendo: https://www.google.com/flights?hl=es#search;f=BGA;t=MIA;d=20...
+2026-11-30 01:56:29,755  WARNING    ❌ No se pudo extraer el precio
+2026-11-30 01:56:29,777  WARNING    Saltando — no se obtuvo precio
+2026-11-30 01:56:29,778  INFO  
+🔍 🎮 Próximos juegos Game Pass
+2026-11-30 01:56:29,890  INFO    Abriendo: https://www.xbox.com/en-US/xbox-game-pass/games...
+2026-11-30 01:56:34,719  WARNING    ❌ No se pudo extraer el precio
+2026-11-30 01:56:34,747  WARNING    Saltando — no se obtuvo precio
+2026-11-30 01:56:34,759  INFO  
+✅ Revisión completa — 0 alerta(s)
+
+2026-11-30 01:56:34,821  ERROR  Error enviando Discord: HTTP 404 {"message": "Unknown Webhook", "code": 10015}
+2026-11-30 01:56:34,852  INFO  Mensaje enviado a ntfy
+2026-11-30 01:56:34,916  ERROR  Error enviando Discord: HTTP 404 {"message": "Unknown Webhook", "code": 10015}
+2026-11-30 01:56:34,948  INFO  Mensaje enviado a ntfy
+2026-11-30 01:56:35,011  ERROR  Error enviando Discord: HTTP 404 {"message": "Unknown Webhook", "code": 10015}
+2026-11-30 01:56:35,043  INFO  Mensaje enviado a ntfy
