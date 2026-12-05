@@ -38133,3 +38133,32 @@
 
 2026-12-05 10:46:37,409  ERROR  Error enviando Discord: HTTP 404 {"message": "Unknown Webhook", "code": 10015}
 2026-12-05 10:46:37,535  INFO  Mensaje enviado a ntfy
+2026-12-05 19:17:17,136  INFO  
+──────────────────────────────────────────────────
+2026-12-05 19:17:17,136  INFO  ▶ Revisando 3 producto(s) — 2026-12-05 19:17
+2026-12-05 19:17:17,136  INFO  ──────────────────────────────────────────────────
+2026-12-05 19:17:17,398  INFO  
+🔍 ✈️ Vuelo Bogotá → Miami
+2026-12-05 19:17:17,399  INFO    APIs de vuelo no disponibles; usando Skyscanner como respaldo
+2026-12-05 19:17:17,959  INFO    Abriendo: https://www.google.com/flights?hl=es#search;f=BOG;t=MIA;d=20...
+2026-12-05 19:17:22,623  WARNING    ❌ No se pudo extraer el precio
+2026-12-05 19:17:22,655  WARNING    Saltando — no se obtuvo precio
+2026-12-05 19:17:22,656  INFO  
+🔍 ✈️ Vuelo Bucaramanga → Miami
+2026-12-05 19:17:22,656  INFO    APIs de vuelo no disponibles; usando Skyscanner como respaldo
+2026-12-05 19:17:22,835  INFO    Abriendo: https://www.google.com/flights?hl=es#search;f=BGA;t=MIA;d=20...
+2026-12-05 19:17:27,138  WARNING    ❌ No se pudo extraer el precio
+2026-12-05 19:17:27,234  WARNING    Saltando — no se obtuvo precio
+2026-12-05 19:17:27,235  INFO  
+🔍 🎮 Próximos juegos Game Pass
+2026-12-05 19:17:27,416  INFO    Abriendo: https://www.xbox.com/en-US/xbox-game-pass/games...
+2026-12-05 19:17:32,516  WARNING    ❌ No se pudo extraer el precio
+2026-12-05 19:17:32,576  WARNING    Saltando — no se obtuvo precio
+2026-12-05 19:17:32,596  INFO  
+✅ Revisión completa — 3 alerta(s)
+
+2026-12-05 19:17:32,719  ERROR  Error enviando Discord: HTTP 404 {"message": "Unknown Webhook", "code": 10015}
+2026-12-05 19:17:32,919  ERROR  Error enviando Discord: HTTP 404 {"message": "Unknown Webhook", "code": 10015}
+2026-12-05 19:17:32,977  INFO  Mensaje enviado a ntfy
+2026-12-05 19:17:33,046  ERROR  Error enviando Discord: HTTP 404 {"message": "Unknown Webhook", "code": 10015}
+2026-12-05 19:17:33,079  INFO  Mensaje enviado a ntfy
