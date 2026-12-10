@@ -38417,3 +38417,34 @@
 2026-12-09 12:49:28,300  ERROR  Error enviando Discord: HTTP 404 {"message": "Unknown Webhook", "code": 10015}
 2026-12-09 12:49:28,441  ERROR  Error enviando Discord: HTTP 404 {"message": "Unknown Webhook", "code": 10015}
 2026-12-09 12:49:28,699  INFO  Mensaje enviado a ntfy
+2026-12-10 04:11:01,915  INFO  
+──────────────────────────────────────────────────
+2026-12-10 04:11:01,915  INFO  ▶ Revisando 3 producto(s) — 2026-12-10 04:11
+2026-12-10 04:11:01,915  INFO  ──────────────────────────────────────────────────
+2026-12-10 04:11:02,128  INFO  
+🔍 ✈️ Vuelo Bogotá → Miami
+2026-12-10 04:11:02,128  INFO    APIs de vuelo no disponibles; usando Skyscanner como respaldo
+2026-12-10 04:11:02,362  INFO    Abriendo: https://www.google.com/flights?hl=es#search;f=BOG;t=MIA;d=20...
+2026-12-10 04:11:06,597  WARNING    ❌ No se pudo extraer el precio
+2026-12-10 04:11:06,627  WARNING    Saltando — no se obtuvo precio
+2026-12-10 04:11:06,628  INFO  
+🔍 ✈️ Vuelo Bucaramanga → Miami
+2026-12-10 04:11:06,628  INFO    APIs de vuelo no disponibles; usando Skyscanner como respaldo
+2026-12-10 04:11:06,801  INFO    Abriendo: https://www.google.com/flights?hl=es#search;f=BGA;t=MIA;d=20...
+2026-12-10 04:11:11,103  WARNING    ❌ No se pudo extraer el precio
+2026-12-10 04:11:11,131  WARNING    Saltando — no se obtuvo precio
+2026-12-10 04:11:11,132  INFO  
+🔍 🎮 Próximos juegos Game Pass
+2026-12-10 04:11:11,312  INFO    Abriendo: https://www.xbox.com/en-US/xbox-game-pass/games...
+2026-12-10 04:11:16,543  WARNING    ❌ No se pudo extraer el precio
+2026-12-10 04:11:16,590  WARNING    Saltando — no se obtuvo precio
+2026-12-10 04:11:16,609  INFO  
+✅ Revisión completa — 3 alerta(s)
+
+2026-12-10 04:11:16,694  ERROR  Error enviando Discord: HTTP 404 {"message": "Unknown Webhook", "code": 10015}
+2026-12-10 04:11:16,778  ERROR  Error enviando Discord: HTTP 404 {"message": "Unknown Webhook", "code": 10015}
+2026-12-10 04:11:16,888  INFO  Mensaje enviado a ntfy
+2026-12-10 04:11:16,968  ERROR  Error enviando Discord: HTTP 404 {"message": "Unknown Webhook", "code": 10015}
+2026-12-10 04:11:17,002  INFO  Mensaje enviado a ntfy
+2026-12-10 04:11:17,074  ERROR  Error enviando Discord: HTTP 404 {"message": "Unknown Webhook", "code": 10015}
+2026-12-10 04:11:17,110  INFO  Mensaje enviado a ntfy
