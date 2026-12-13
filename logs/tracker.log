@@ -38564,3 +38564,30 @@
 2026-12-12 19:49:37,666  INFO  Mensaje enviado a ntfy
 2026-12-12 19:49:37,792  ERROR  Error enviando Discord: HTTP 404 {"message": "Unknown Webhook", "code": 10015}
 2026-12-12 19:49:37,899  INFO  Mensaje enviado a ntfy
+2026-12-13 08:36:47,076  INFO  
+──────────────────────────────────────────────────
+2026-12-13 08:36:47,076  INFO  ▶ Revisando 3 producto(s) — 2026-12-13 08:36
+2026-12-13 08:36:47,076  INFO  ──────────────────────────────────────────────────
+2026-12-13 08:36:47,240  INFO  
+🔍 ✈️ Vuelo Bogotá → Miami
+2026-12-13 08:36:47,240  INFO    APIs de vuelo no disponibles; usando Skyscanner como respaldo
+2026-12-13 08:36:47,812  INFO    Abriendo: https://www.google.com/flights?hl=es#search;f=BOG;t=MIA;d=20...
+2026-12-13 08:36:52,126  WARNING    ❌ No se pudo extraer el precio
+2026-12-13 08:36:52,154  WARNING    Saltando — no se obtuvo precio
+2026-12-13 08:36:52,155  INFO  
+🔍 ✈️ Vuelo Bucaramanga → Miami
+2026-12-13 08:36:52,155  INFO    APIs de vuelo no disponibles; usando Skyscanner como respaldo
+2026-12-13 08:36:52,303  INFO    Abriendo: https://www.google.com/flights?hl=es#search;f=BGA;t=MIA;d=20...
+2026-12-13 08:36:56,525  WARNING    ❌ No se pudo extraer el precio
+2026-12-13 08:36:56,551  WARNING    Saltando — no se obtuvo precio
+2026-12-13 08:36:56,552  INFO  
+🔍 🎮 Próximos juegos Game Pass
+2026-12-13 08:36:56,710  INFO    Abriendo: https://www.xbox.com/en-US/xbox-game-pass/games...
+2026-12-13 08:37:01,343  WARNING    ❌ No se pudo extraer el precio
+2026-12-13 08:37:01,374  WARNING    Saltando — no se obtuvo precio
+2026-12-13 08:37:01,400  INFO  
+✅ Revisión completa — 3 alerta(s)
+
+2026-12-13 08:37:01,519  ERROR  Error enviando Discord: HTTP 404 {"message": "Unknown Webhook", "code": 10015}
+2026-12-13 08:37:01,688  ERROR  Error enviando Discord: HTTP 404 {"message": "Unknown Webhook", "code": 10015}
+2026-12-13 08:37:01,894  INFO  Mensaje enviado a ntfy
