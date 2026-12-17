@@ -38811,3 +38811,31 @@
 2026-12-17 13:12:22,399  ERROR  Error enviando Discord: HTTP 404 {"message": "Unknown Webhook", "code": 10015}
 2026-12-17 13:12:22,595  ERROR  Error enviando Discord: HTTP 404 {"message": "Unknown Webhook", "code": 10015}
 2026-12-17 13:12:22,854  INFO  Mensaje enviado a ntfy
+2026-12-17 18:29:31,042  INFO  
+──────────────────────────────────────────────────
+2026-12-17 18:29:31,042  INFO  ▶ Revisando 3 producto(s) — 2026-12-17 18:29
+2026-12-17 18:29:31,042  INFO  ──────────────────────────────────────────────────
+2026-12-17 18:29:31,198  INFO  
+🔍 ✈️ Vuelo Bogotá → Miami
+2026-12-17 18:29:31,198  INFO    APIs de vuelo no disponibles; usando Skyscanner como respaldo
+2026-12-17 18:29:32,206  INFO    Abriendo: https://www.google.com/flights?hl=es#search;f=BOG;t=MIA;d=20...
+2026-12-17 18:29:36,521  WARNING    ❌ No se pudo extraer el precio
+2026-12-17 18:29:36,544  WARNING    Saltando — no se obtuvo precio
+2026-12-17 18:29:36,545  INFO  
+🔍 ✈️ Vuelo Bucaramanga → Miami
+2026-12-17 18:29:36,545  INFO    APIs de vuelo no disponibles; usando Skyscanner como respaldo
+2026-12-17 18:29:36,656  INFO    Abriendo: https://www.google.com/flights?hl=es#search;f=BGA;t=MIA;d=20...
+2026-12-17 18:29:40,729  WARNING    ❌ No se pudo extraer el precio
+2026-12-17 18:29:40,750  WARNING    Saltando — no se obtuvo precio
+2026-12-17 18:29:40,751  INFO  
+🔍 🎮 Próximos juegos Game Pass
+2026-12-17 18:29:40,864  INFO    Abriendo: https://www.xbox.com/en-US/xbox-game-pass/games...
+2026-12-17 18:29:46,995  WARNING    ❌ No se pudo extraer el precio
+2026-12-17 18:29:47,017  WARNING    Saltando — no se obtuvo precio
+2026-12-17 18:29:47,028  INFO  
+✅ Revisión completa — 0 alerta(s)
+
+2026-12-17 18:29:47,172  ERROR  Error enviando Discord: HTTP 404 {"message": "Unknown Webhook", "code": 10015}
+2026-12-17 18:30:32,207  ERROR  Error enviando ntfy: <urlopen error [Errno 101] Network is unreachable>
+2026-12-17 18:30:32,365  ERROR  Error enviando Discord: HTTP 404 {"message": "Unknown Webhook", "code": 10015}
+2026-12-17 18:31:17,408  ERROR  Error enviando ntfy: <urlopen error [Errno 101] Network is unreachable>
