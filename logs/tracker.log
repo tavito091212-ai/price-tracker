@@ -39111,3 +39111,33 @@
 
 2026-12-19 22:13:24,577  ERROR  Error enviando Discord: HTTP 404 {"message": "Unknown Webhook", "code": 10015}
 2026-12-19 22:13:24,834  INFO  Mensaje enviado a ntfy
+2026-12-20 01:05:23,688  INFO  
+──────────────────────────────────────────────────
+2026-12-20 01:05:23,688  INFO  ▶ Revisando 3 producto(s) — 2026-12-20 01:05
+2026-12-20 01:05:23,688  INFO  ──────────────────────────────────────────────────
+2026-12-20 01:05:23,838  INFO  
+🔍 ✈️ Vuelo Bogotá → Miami
+2026-12-20 01:05:23,838  INFO    APIs de vuelo no disponibles; usando Skyscanner como respaldo
+2026-12-20 01:05:24,129  INFO    Abriendo: https://www.google.com/flights?hl=es#search;f=BOG;t=MIA;d=20...
+2026-12-20 01:05:28,347  WARNING    ❌ No se pudo extraer el precio
+2026-12-20 01:05:28,372  WARNING    Saltando — no se obtuvo precio
+2026-12-20 01:05:28,372  INFO  
+🔍 ✈️ Vuelo Bucaramanga → Miami
+2026-12-20 01:05:28,372  INFO    APIs de vuelo no disponibles; usando Skyscanner como respaldo
+2026-12-20 01:05:28,493  INFO    Abriendo: https://www.google.com/flights?hl=es#search;f=BGA;t=MIA;d=20...
+2026-12-20 01:05:32,666  WARNING    ❌ No se pudo extraer el precio
+2026-12-20 01:05:32,691  WARNING    Saltando — no se obtuvo precio
+2026-12-20 01:05:32,691  INFO  
+🔍 🎮 Próximos juegos Game Pass
+2026-12-20 01:05:32,807  INFO    Abriendo: https://www.xbox.com/en-US/xbox-game-pass/games...
+2026-12-20 01:05:38,410  WARNING    ❌ No se pudo extraer el precio
+2026-12-20 01:05:38,441  WARNING    Saltando — no se obtuvo precio
+2026-12-20 01:05:38,452  INFO  
+✅ Revisión completa — 0 alerta(s)
+
+2026-12-20 01:05:38,599  ERROR  Error enviando Discord: HTTP 404 {"message": "Unknown Webhook", "code": 10015}
+2026-12-20 01:05:38,860  INFO  Mensaje enviado a ntfy
+2026-12-20 01:05:39,000  ERROR  Error enviando Discord: HTTP 404 {"message": "Unknown Webhook", "code": 10015}
+2026-12-20 01:05:39,262  INFO  Mensaje enviado a ntfy
+2026-12-20 01:05:39,426  ERROR  Error enviando Discord: HTTP 404 {"message": "Unknown Webhook", "code": 10015}
+2026-12-20 01:05:39,688  INFO  Mensaje enviado a ntfy
