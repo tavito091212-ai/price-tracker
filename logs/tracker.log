@@ -40468,3 +40468,30 @@
 
 2027-01-01 23:44:02,193  ERROR  Error enviando Discord: HTTP 404 {"message": "Unknown Webhook", "code": 10015}
 2027-01-01 23:44:02,406  INFO  Mensaje enviado a ntfy
+2027-01-02 06:28:34,791  INFO  
+──────────────────────────────────────────────────
+2027-01-02 06:28:34,791  INFO  ▶ Revisando 3 producto(s) — 2027-01-02 06:28
+2027-01-02 06:28:34,791  INFO  ──────────────────────────────────────────────────
+2027-01-02 06:28:35,019  INFO  
+🔍 ✈️ Vuelo Bogotá → Miami
+2027-01-02 06:28:35,019  INFO    APIs de vuelo no disponibles; usando Skyscanner como respaldo
+2027-01-02 06:28:35,244  INFO    Abriendo: https://www.google.com/flights?hl=es#search;f=BOG;t=MIA;d=20...
+2027-01-02 06:28:39,467  WARNING    ❌ No se pudo extraer el precio
+2027-01-02 06:28:39,501  WARNING    Saltando — no se obtuvo precio
+2027-01-02 06:28:39,502  INFO  
+🔍 ✈️ Vuelo Bucaramanga → Miami
+2027-01-02 06:28:39,502  INFO    APIs de vuelo no disponibles; usando Skyscanner como respaldo
+2027-01-02 06:28:39,671  INFO    Abriendo: https://www.google.com/flights?hl=es#search;f=BGA;t=MIA;d=20...
+2027-01-02 06:28:43,840  WARNING    ❌ No se pudo extraer el precio
+2027-01-02 06:28:43,874  WARNING    Saltando — no se obtuvo precio
+2027-01-02 06:28:43,876  INFO  
+🔍 🎮 Próximos juegos Game Pass
+2027-01-02 06:28:44,048  INFO    Abriendo: https://www.xbox.com/en-US/xbox-game-pass/games...
+2027-01-02 06:28:49,084  WARNING    ❌ No se pudo extraer el precio
+2027-01-02 06:28:49,125  WARNING    Saltando — no se obtuvo precio
+2027-01-02 06:28:49,152  INFO  
+✅ Revisión completa — 3 alerta(s)
+
+2027-01-02 06:28:49,244  ERROR  Error enviando Discord: HTTP 404 {"message": "Unknown Webhook", "code": 10015}
+2027-01-02 06:28:49,350  ERROR  Error enviando Discord: HTTP 404 {"message": "Unknown Webhook", "code": 10015}
+2027-01-02 06:28:49,457  INFO  Mensaje enviado a ntfy
